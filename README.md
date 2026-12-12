@@ -21,7 +21,8 @@
 
 ### Блок-схема
 
-![Блок-схема](./homework_4_schema.png)
+![Uploading image.png…]()
+
 
 ---
 
