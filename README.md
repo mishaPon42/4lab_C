@@ -21,7 +21,7 @@
 
 ### Блок-схема
 
-![Uploading image.png…]()
+<img width="602" height="572" alt="_homework_4_schema" src="https://github.com/user-attachments/assets/423ac7d2-8365-474d-9e39-44c3c8a64c46" />
 
 
 ---
